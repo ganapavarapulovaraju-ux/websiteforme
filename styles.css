@@ -135,7 +135,7 @@ main {
   border-radius: var(--radius);
   padding: 1.45rem 1.65rem;
   box-shadow: var(--shadow);
-  scroll-margin-top: 3.5rem;
+  scroll-margin-top: 4.5rem;
 }
 
 .card h2 {
@@ -150,6 +150,11 @@ main {
   margin: 1.1rem 0 0.45rem;
   font-size: 1rem;
   color: var(--primary-light);
+}
+
+.card a {
+  color: var(--primary-light);
+  word-break: break-word;
 }
 
 .section-header {
